@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İbrahim Azili</title>
+  <meta name="description" content="İbrahim Azili - Bilgisayar Mühendisi. Projelerim ve hakkımda bilgiler.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Arka plandaki yumuşak renk lekeleri (sadece görsellik için) -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#top">İbrahim<span>.</span></a>
+    <nav>
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="#alanlar">Alanlar</a>
+      <a href="#yolculuk">Yolculuk</a>
+      <a href="#projeler">Projeler</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- GİRİŞ -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Bilgisayar Mühendisi</p>
+        <h1>Merhaba, ben <span class="gradient-text">İbrahim Azili.</span></h1>
+        <p class="lead">Yazılım geliştirmeye yeni başlayan bir bilgisayar mühendisiyim. Fikirleri çalışan projelere dönüştürerek öğreniyorum.</p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="#projeler">Projelerime bak</a>
+          <a class="btn btn-ghost" href="#iletisim">İletişime geç</a>
+        </div>
+      </div>
+      <!-- foto.jpg dosyası bu dosyayla aynı klasördeyse fotoğraf görünür, yoksa "İA" harfleri görünür -->
+      <img class="avatar" src="foto.jpg" alt="İbrahim Azili" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'avatar',textContent:'İA'}))">
+    </section>
+
+    <!-- KISA BİLGİLER -->
+    <section class="stats reveal">
+      <div class="stat">
+        <strong>Erciyes</strong>
+        <span>Üniversitesi mezunu</span>
+      </div>
+      <div class="stat">
+        <strong>Bilgisayar</strong>
+        <span>Mühendisliği</span>
+      </div>
+      <div class="stat">
+        <strong>Her gün</strong>
+        <span>yeni bir şey öğreniyorum</span>
+      </div>
+    </section>
+
+    <!-- HAKKIMDA -->
+    <section id="hakkimda" class="reveal">
+      <h2>Hakkımda</h2>
+      <p>Erciyes Üniversitesi mezunuyum. Şu an yazılım dünyasında kendi ilgi alanlarımı keşfediyor, projeler geliştirerek hem öğreniyor hem de ürettiklerimi burada paylaşıyorum.</p>
+      <p>Mühendislik problemlerine yaklaşan, öğrenmeye açık bir ekibin parçası olmak istiyorum.</p>
+    </section>
+
+    <!-- ODAKLANDIĞIM ALANLAR -->
+    <section id="alanlar" class="reveal">
+      <h2>Odaklandığım alanlar</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="icon">📱</div>
+          <h3>Mobil uygulama</h3>
+          <p>TypeScript ve React Native ile Android ve iOS için uygulamalar.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🤖</div>
+          <h3>Yapay zeka</h3>
+          <p>Uygulamalara yapay zeka özellikleri eklemeyi öğreniyorum.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🗺️</div>
+          <h3>Harita ve konum</h3>
+          <p>Konum verisiyle çalışan, harita üzerinde bilgi gösteren arayüzler.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🌿</div>
+          <h3>Git ve GitHub</h3>
+          <p>Projelerimi düzenli tutmak ve paylaşmak için sürüm kontrolü.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- YOLCULUK -->
+    <section id="yolculuk" class="reveal">
+      <h2>Yolculuğum</h2>
+      <ol class="timeline">
+        <li>
+          <h3>Mezuniyet</h3>
+          <p>Erciyes Üniversitesi'nde bilgisayar mühendisliği eğitimimi tamamladım.</p>
+        </li>
+        <li>
+          <h3>Şimdi</h3>
+          <p>Kişisel portfolyo sitemi hazırlıyor ve yazılım becerilerimi projelerle geliştiriyorum.</p>
+        </li>
+        <li>
+          <h3>Sıradaki</h3>
+          <p>Yapay zeka ve harita kullanan, sosyal özellikleri olan bir tatil planlama uygulaması.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- PROJELER -->
+    <section id="projeler" class="reveal">
+      <h2>Projeler</h2>
+      <div class="project-list">
+        <article class="project">
+          <div class="thumb thumb-1"><span>Web</span></div>
+          <div class="project-body">
+            <h3>Kişisel Portfolyo Sitesi</h3>
+            <p>Projelerimi ve kendimi tanıttığım, sade tasarımlı bu site. HTML ve CSS ile sıfırdan hazırlandı.</p>
+            <span class="tag">Hazırlanıyor</span>
+          </div>
+        </article>
+        <article class="project">
+          <div class="thumb thumb-2"><span>Mobil</span></div>
+          <div class="project-body">
+            <h3>Yapay Zeka Destekli Tatil Planlayıcı</h3>
+            <p>Gideceğin şehri yaz, yapay zeka günlük rota önersin, rota haritada görünsün. Arkadaşlarla ortak plan yapma özelliği de gelecek.</p>
+            <span class="tag">Planlanıyor</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- İLETİŞİM -->
+    <section id="iletisim" class="contact reveal">
+      <h2>Birlikte çalışalım</h2>
+      <p>Bir fikrin ya da fırsatın varsa benimle bağlantı kurabilirsin.</p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/ibrahim-azili-a37964257" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/ibrahimazili" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 İbrahim Azili</p>
+  </footer>
+
+  <script>
+    // Bölümler ekrana girince yumuşakça belirsin
+    const items = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      items.forEach((el) => observer.observe(el));
+    } else {
+      items.forEach((el) => el.classList.add('visible'));
+    }
+  </script>
+</body>
+</html>
