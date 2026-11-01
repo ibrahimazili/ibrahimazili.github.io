@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gezi Haritası | İbrahim Azili</title>
+  <meta name="description" content="Şehir arayıp haritada gezi noktaları biriktirebildiğin küçük bir proje.">
+  <!-- Leaflet: ücretsiz, açık kaynaklı harita kütüphanesi -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="map.css">
+</head>
+<body>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">İbrahim<span>.</span></a>
+    <nav>
+      <a href="index.html#projeler">← Projelere dön</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="map-intro">
+      <p class="eyebrow">Mini proje #2</p>
+      <h1>Gezi <span class="gradient-text">Haritası</span></h1>
+      <p class="lead">Bir şehir ara ya da haritaya tıkla, gezmek istediğin yerleri listene ekle. Her yerin güncel hava durumunu da görürsün. Listen bu tarayıcıda saklanır.</p>
+
+      <form id="search-form" class="search-form">
+        <input id="city-input" type="text" placeholder="Örn: Roma, Kapadokya, Tokyo" autocomplete="off" required>
+        <button class="btn btn-primary" type="submit">Ara ve ekle</button>
+      </form>
+      <p id="status" class="status" role="status"></p>
+    </section>
+
+    <section class="map-layout">
+      <!-- Harita buraya çizilir -->
+      <div id="map" aria-label="Gezi haritası"></div>
+
+      <!-- Kaydedilen yerlerin listesi -->
+      <aside class="places">
+        <h2>Gezi listem</h2>
+        <p id="empty-note" class="muted">Henüz bir yer eklemedin.</p>
+        <ul id="place-list" class="place-list"></ul>
+      </aside>
+    </section>
+
+    <p class="credit">Harita verisi © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> katkıda bulunanlar. Şehir araması <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> ile yapılır.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 İbrahim Azili</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="map.js"></script>
+</body>
+</html>

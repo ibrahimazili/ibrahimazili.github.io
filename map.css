@@ -1,0 +1,166 @@
+/* Harita sayfasına özel stiller. Renkler style.css içindeki değişkenlerden gelir. */
+
+.map-intro {
+  padding: 40px 0 10px;
+}
+
+.muted {
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Arama kutusu ve buton yan yana */
+.search-form {
+  display: flex;
+  gap: 10px;
+  max-width: 480px;
+}
+
+.search-form input {
+  flex: 1;
+  padding: 12px 18px;
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  outline: none;
+}
+
+.search-form input:focus {
+  border-color: var(--accent);
+}
+
+.search-form button {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  white-space: nowrap;
+}
+
+.status {
+  min-height: 1.5em;
+  margin: 12px 0 0;
+  color: var(--muted);
+}
+
+.status.error {
+  color: #e11d48;
+}
+
+/* Harita solda, liste sağda */
+.map-layout {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 20px;
+  padding-top: 20px;
+}
+
+#map {
+  height: 460px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  z-index: 0;
+}
+
+/* Liste kartı */
+.places {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px;
+  max-height: 460px;
+  overflow-y: auto;
+}
+
+.places h2 {
+  font-size: 1.15rem;
+  margin: 0 0 12px;
+}
+
+.places h2::after {
+  display: none;
+}
+
+.place-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.place-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.place-list li:last-child {
+  border-bottom: none;
+}
+
+.place-name {
+  flex: 1;
+  background: none;
+  border: none;
+  padding: 0;
+  text-align: left;
+  font: inherit;
+  font-size: 0.93rem;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.place-name:hover {
+  color: var(--accent);
+}
+
+.place-delete {
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 2px 9px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.place-delete:hover {
+  color: #e11d48;
+  border-color: #e11d48;
+}
+
+.credit {
+  margin-top: 30px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* Yerin adı ve altındaki hava durumu satırı */
+.place-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.place-weather {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+/* Telefon ekranı: liste haritanın altına iner */
+@media (max-width: 760px) {
+  .map-layout {
+    grid-template-columns: 1fr;
+  }
+  #map {
+    height: 360px;
+  }
+  .places {
+    max-height: none;
+  }
+}
