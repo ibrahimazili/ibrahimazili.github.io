@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hava Durumu | İbrahim Azili</title>
+  <meta name="description" content="Şehir adı yazarak güncel hava durumunu ve 5 günlük tahmini gösteren küçük bir proje.">
+  <!-- Ana sitenin stilini tekrar kullanıyoruz, üstüne bu sayfaya özel stil ekliyoruz -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">İbrahim<span>.</span></a>
+    <nav>
+      <a href="index.html#projeler">← Projelere dön</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="weather-intro">
+      <p class="eyebrow">Mini proje #1</p>
+      <h1>Hava <span class="gradient-text">Durumu</span></h1>
+      <p class="lead">Bir şehir adı yaz, güncel hava durumunu ve önümüzdeki 5 günün tahminini göreyim.</p>
+
+      <!-- Arama formu -->
+      <form id="search-form" class="search-form">
+        <input id="city-input" type="text" placeholder="Örn: İstanbul, Ankara, Paris" autocomplete="off" required>
+        <button class="btn btn-primary" type="submit">Ara</button>
+      </form>
+
+      <!-- Yükleniyor / hata mesajları burada görünür -->
+      <p id="status" class="status" role="status"></p>
+    </section>
+
+    <!-- Sonuçlar: başta gizli, arama yapılınca dolacak -->
+    <section id="result" class="result" hidden>
+      <div class="current">
+        <div class="current-main">
+          <div id="current-icon" class="current-icon"></div>
+          <div>
+            <h2 id="city-name"></h2>
+            <p id="current-desc" class="muted"></p>
+          </div>
+        </div>
+        <div id="current-temp" class="current-temp"></div>
+        <ul class="current-details">
+          <li><span>Hissedilen</span><strong id="feels-like"></strong></li>
+          <li><span>Nem</span><strong id="humidity"></strong></li>
+          <li><span>Rüzgar</span><strong id="wind"></strong></li>
+        </ul>
+      </div>
+
+      <h3 class="forecast-title">5 günlük tahmin</h3>
+      <div id="forecast" class="forecast"></div>
+    </section>
+
+    <p class="credit">Veriler <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> servisinden alınır.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 İbrahim Azili</p>
+  </footer>
+
+  <script src="weather.js"></script>
+</body>
+</html>

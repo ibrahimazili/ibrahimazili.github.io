@@ -392,6 +392,14 @@ h2::after {
   color: var(--muted);
 }
 
+/* Proje kartındaki demo bağlantısı */
+.project-link {
+  display: inline-block;
+  margin-left: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
 /* İletişim bölümü */
 .contact {
   text-align: center;
