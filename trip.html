@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tatil Planlayıcı | İbrahim Azili</title>
+  <meta name="description" content="Gideceğin şehri, gün sayını ve ilgi alanlarını seç, gün gün gezi planını haritada gör.">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="trip.css">
+</head>
+<body>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">İbrahim<span>.</span></a>
+    <nav>
+      <a href="index.html#projeler">← Projelere dön</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="trip-intro">
+      <p class="eyebrow">Ana proje</p>
+      <h1>Tatil <span class="gradient-text">Planlayıcı</span></h1>
+      <p class="lead">Gideceğin şehri, kaç gün kalacağını ve nelerden hoşlandığını seç, sana gün gün bir gezi planı çıkaralım.</p>
+
+      <!-- Şimdilik gerçek yapay zeka bağlı değil, bunu açıkça belirtiyoruz -->
+      <p class="notice">Önizleme sürümü: şu an yapay zeka henüz bağlı değil, hangi şehri yazarsan yaz örnek bir Roma planı gösterilir.</p>
+
+      <form id="trip-form" class="trip-form">
+        <label class="field">
+          <span>Şehir</span>
+          <input id="city" type="text" value="Roma" required>
+        </label>
+
+        <label class="field">
+          <span>Kaç gün?</span>
+          <select id="days">
+            <option value="1">1 gün</option>
+            <option value="2">2 gün</option>
+            <option value="3" selected>3 gün</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Bütçe</span>
+          <select id="budget">
+            <option value="ekonomik">Ekonomik</option>
+            <option value="orta" selected>Orta</option>
+            <option value="lüks">Lüks</option>
+          </select>
+        </label>
+
+        <fieldset class="field interests">
+          <legend>İlgi alanların</legend>
+          <label><input type="checkbox" name="interest" value="tarih" checked> Tarih ve kültür</label>
+          <label><input type="checkbox" name="interest" value="doğa"> Doğa</label>
+          <label><input type="checkbox" name="interest" value="yemek" checked> Yemek</label>
+          <label><input type="checkbox" name="interest" value="alışveriş"> Alışveriş</label>
+          <label><input type="checkbox" name="interest" value="eğlence"> Eğlence</label>
+        </fieldset>
+
+        <button class="btn btn-primary" type="submit">Planı oluştur</button>
+      </form>
+
+      <p id="status" class="status" role="status"></p>
+    </section>
+
+    <!-- Sonuç alanı: başta gizli -->
+    <section id="result" class="trip-result" hidden>
+      <h2 id="plan-title"></h2>
+      <p id="plan-summary" class="muted"></p>
+
+      <div class="trip-layout">
+        <div id="plan-days" class="plan-days"></div>
+        <div id="map" aria-label="Gezi planı haritası"></div>
+      </div>
+    </section>
+
+    <p class="credit">Harita verisi © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> katkıda bulunanlar.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 İbrahim Azili</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="trip.js"></script>
+</body>
+</html>
